@@ -1,0 +1,10 @@
+[project]
+name = "leetcode-75"
+version = "1.0.0"
+description = "LeetCode 75 study plan, worked in Python with tests and notes"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "problems"]
+pythonpath = ["."]
+addopts = "--import-mode=importlib -q"
