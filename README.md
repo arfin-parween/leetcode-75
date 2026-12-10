@@ -24,7 +24,7 @@ The card above and everything in this section are generated from the header of e
 <!-- tracker:start -->
 <div align="center">
 
-**0 / 75 solved · 0%**
+**1 / 75 solved · 1%**
 
 `▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱`
 
@@ -34,7 +34,7 @@ The card above and everything in this section are generated from the header of e
 
 | | Pattern | Progress | Solved |
 |--:|:--|:--|--:|
-| 01 | [Array / String](#array--string) | `▱▱▱▱▱▱▱▱▱` | 0/9 |
+| 01 | [Array / String](#array--string) | `▰▱▱▱▱▱▱▱▱` | 1/9 |
 | 02 | [Two Pointers](#two-pointers) | `▱▱▱▱▱▱▱▱▱` | 0/4 |
 | 03 | [Sliding Window](#sliding-window) | `▱▱▱▱▱▱▱▱▱` | 0/4 |
 | 04 | [Prefix Sum](#prefix-sum) | `▱▱▱▱▱▱▱▱▱` | 0/2 |
@@ -61,11 +61,11 @@ The card above and everything in this section are generated from the header of e
 
 #### Array / String
 
-<sub>0/9 solved</sub>
+<sub>1/9 solved</sub>
 
 | # | Problem | Level | Status | Pattern | Time | Space | Solved |
 |--:|:--|:-:|:-:|:--|:--|:--|:--|
-| 01 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/)<br><sub>[code](problems/01-array-string/01-merge-strings-alternately/solution.py) · [notes](problems/01-array-string/01-merge-strings-alternately/README.md)</sub> | 🟢 | ⬜ | · | · | · | · |
+| 01 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/)<br><sub>[code](problems/01-array-string/01-merge-strings-alternately/solution.py) · [notes](problems/01-array-string/01-merge-strings-alternately/README.md)</sub> | 🟢 | ✅ | Two Pointer | `O(n)` | `O(n)` | 2026-12-11 |
 | 02 | [1071. Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/)<br><sub>[code](problems/01-array-string/02-greatest-common-divisor-of-strings/solution.py) · [notes](problems/01-array-string/02-greatest-common-divisor-of-strings/README.md)</sub> | 🟢 | ⬜ | · | · | · | · |
 | 03 | [1431. Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/)<br><sub>[code](problems/01-array-string/03-kids-with-the-greatest-number-of-candies/solution.py) · [notes](problems/01-array-string/03-kids-with-the-greatest-number-of-candies/README.md)</sub> | 🟢 | ⬜ | · | · | · | · |
 | 04 | [605. Can Place Flowers](https://leetcode.com/problems/can-place-flowers/)<br><sub>[code](problems/01-array-string/04-can-place-flowers/solution.py) · [notes](problems/01-array-string/04-can-place-flowers/README.md)</sub> | 🟢 | ⬜ | · | · | · | · |
